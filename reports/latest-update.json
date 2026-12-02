@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30T23:23:23.686Z",
+  "generated_at": "2026-12-02T07:58:29.608Z",
   "source_fetch": {
-    "generated_at": "2026-11-30T23:23:19.609Z",
+    "generated_at": "2026-12-02T07:58:24.980Z",
     "sources_checked": 17,
     "sources_changed": 2,
     "errors": [],
@@ -14,11 +14,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "d77b2428699766941c6d5a0c810f766431b16eacde02535a72e716d2cb0fa5c8",
-        "raw_hash": "4c11344817af33bad10a4c06bb809a111c591fb8cf4df746d38907491ff08a49",
+        "raw_hash": "59be52408d8605ee804a33c253e4dd2069afe2796ab777a3dc203912cc663698",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-2026-senate-bill-list.html",
-        "checked_at": "2026-11-30T23:23:03.551Z"
+        "checked_at": "2026-12-02T07:58:11.533Z"
       },
       {
         "label": "Florida Senate 2026 House bill list",
@@ -28,11 +28,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "a99bcaf5c3de9f5c064de2bab10a18e9592ded737a91260780e5fe5bbf6e13a9",
-        "raw_hash": "ff946c7751c366edd4bebdcd86fcf8d63fae277463f78c2c142b908c0c4844e6",
+        "raw_hash": "3503db7e3f9e32c6d402711073ed54bfe4e9e7578a98803f3df6040179d980b9",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-2026-house-bill-list.html",
-        "checked_at": "2026-11-30T23:23:04.768Z"
+        "checked_at": "2026-12-02T07:58:12.373Z"
       },
       {
         "label": "Florida Senate 2026F Senate bill list",
@@ -42,11 +42,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "aef8b9cf322f432f8e8366b91c57dde8e73611a916a7b0db298400f66118c5de",
-        "raw_hash": "099a979b1645945a243b4059c4ecaa8387580afd0c091a8f392956e57d621f72",
+        "raw_hash": "6fd715a69aa4c4c57d2f38aeeda0847566c2019bd5d7f40683e677761c9da5ce",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-2026f-senate-bill-list.html",
-        "checked_at": "2026-11-30T23:23:05.461Z"
+        "checked_at": "2026-12-02T07:58:12.984Z"
       },
       {
         "label": "Florida Senate SJR 2-F bill page",
@@ -56,11 +56,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "3e9f2c6aba5b00b07f9f916aef3346ea6f14bf97cce9200212a0556751a88b6e",
-        "raw_hash": "b66a780f046acf696854301ff63ed730223d94de88946b90e3585840e066d9ae",
+        "raw_hash": "ac57076f2d0c7aaf4ba05719a7643d6f84d859a1a59f7f51f56dd09567301ada",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-sjr-2-f-bill-page.html",
-        "checked_at": "2026-11-30T23:23:05.888Z"
+        "checked_at": "2026-12-02T07:58:13.337Z"
       },
       {
         "label": "Florida Senate SB 4-F bill page",
@@ -70,11 +70,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "4d317707f202d8d67837479b61a8285879118a0b94d78ec5b5974e60f91f4ccd",
-        "raw_hash": "1ee259bbcb4fc650f9c85bbc673a3747c422eae03a7f60f8032b26e86cd21b51",
+        "raw_hash": "29066655bbfd56f2dfea666b028c6390ace87f7a9b09c6c4e9214b9356ebec76",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-sb-4-f-bill-page.html",
-        "checked_at": "2026-11-30T23:23:06.436Z"
+        "checked_at": "2026-12-02T07:58:13.963Z"
       },
       {
         "label": "Florida Senate SJR 2-F pre-meeting analysis",
@@ -88,7 +88,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-sjr-2-f-pre-meeting-analysis.pdf",
-        "checked_at": "2026-11-30T23:23:07.156Z"
+        "checked_at": "2026-12-02T07:58:14.646Z"
       },
       {
         "label": "Florida Senate SB 4-F pre-meeting analysis",
@@ -102,7 +102,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-sb-4-f-pre-meeting-analysis.pdf",
-        "checked_at": "2026-11-30T23:23:08.939Z"
+        "checked_at": "2026-12-02T07:58:15.464Z"
       },
       {
         "label": "Florida Senate calendars and bill actions",
@@ -111,12 +111,12 @@
         "status": 200,
         "ok": true,
         "content_type": "text/html; charset=utf-8",
-        "hash": "d0f6b871817ba2b9dbe508be9c14c292e89928987fc3dbe626fecfb71601088b",
-        "raw_hash": "195d7535ffaf47f11de2a0601720d207a1c221efe3c91f69ac519e9b9c42e418",
+        "hash": "feddaa8fad9b8436186ae48fc6987d7ab3f8c914001d0de4c3a1d256bb932744",
+        "raw_hash": "10a1611d2c286f065bf7304a7b7da06ce634c1a44696da7bbc4af122a93492c6",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": true,
         "cache_path": "tmp/source-cache/florida-senate-calendars-and-bill-actions.html",
-        "checked_at": "2026-11-30T23:23:11.567Z"
+        "checked_at": "2026-12-02T07:58:17.849Z"
       },
       {
         "label": "Florida Senate Special Session D update memo",
@@ -130,7 +130,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-special-session-d-update-memo.pdf",
-        "checked_at": "2026-11-30T23:23:11.970Z"
+        "checked_at": "2026-12-02T07:58:18.159Z"
       },
       {
         "label": "Florida Senate Special Session D memo and information",
@@ -144,7 +144,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-special-session-d-memo-and-information.pdf",
-        "checked_at": "2026-11-30T23:23:12.366Z"
+        "checked_at": "2026-12-02T07:58:18.703Z"
       },
       {
         "label": "Governor Special Session F proclamation",
@@ -158,7 +158,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/governor-special-session-f-proclamation.pdf",
-        "checked_at": "2026-11-30T23:23:13.158Z"
+        "checked_at": "2026-12-02T07:58:20.055Z"
       },
       {
         "label": "Governor press release on property tax special session",
@@ -168,11 +168,11 @@
         "ok": true,
         "content_type": "text/html; charset=UTF-8",
         "hash": "6953960c76105750ce46c6af6e26816574a943f5138300be096a374cb945e629",
-        "raw_hash": "65ac299a31da2adcd0b5b9493628c04077dc1158734818880eeaedc24ebba794",
+        "raw_hash": "5cf3703c5ef39e1954a15289b6ddc29fc4a383281cd1b7ba8a4125cb37d0e42d",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/governor-press-release-on-property-tax-special-session.html",
-        "checked_at": "2026-11-30T23:23:15.723Z"
+        "checked_at": "2026-12-02T07:58:21.567Z"
       },
       {
         "label": "Florida Office of Economic and Demographic Research",
@@ -181,12 +181,12 @@
         "status": 200,
         "ok": true,
         "content_type": "text/html;charset=UTF-8",
-        "hash": "a7405a635a63f58f99ce08fd2cbe906c2eeb55108da621325d13ef6271f3965e",
-        "raw_hash": "7ed3ee4898b89803b272988a8b6e570065d00e083beb96dbd2d3145a7a986769",
+        "hash": "ae5b574c81e54960ed5ebce8597f82f6b02834c3386319dbb85f8d82ecf23703",
+        "raw_hash": "3b4783c588f358b6e7b2b15aa2300605c22214eeff965d9a9c8910a7b9593934",
         "hash_strategy": "normalized_html_text_and_links",
-        "changed_since_last_run": false,
+        "changed_since_last_run": true,
         "cache_path": "tmp/source-cache/florida-office-of-economic-and-demographic-research.html",
-        "checked_at": "2026-11-30T23:23:15.996Z"
+        "checked_at": "2026-12-02T07:58:21.805Z"
       },
       {
         "label": "Florida Department of State constitutional amendments",
@@ -196,11 +196,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "0c4a3ba28109f45bbb8f9fe6f62f2f7dd71732a11640fdff1c52d0a44d116304",
-        "raw_hash": "0497c7834cd3bc98766c893497d45cbd53162737c646dedd14e5b64859bc67a6",
+        "raw_hash": "89d29a7044b950d7a85d3175fe21089dbb45af8d1aabf7361f138230c1ff1891",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-department-of-state-constitutional-amendments.html",
-        "checked_at": "2026-11-30T23:23:17.380Z"
+        "checked_at": "2026-12-02T07:58:22.940Z"
       },
       {
         "label": "Constitutional initiatives database",
@@ -210,11 +210,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "b4deaad4ddde4f0792608dae70da665e6c42efa66894ad5ecfdfc3a36f827d92",
-        "raw_hash": "9e83b62b03d0e2899eefd634e515ca05ad65f2cfbcc291a062298c415d7a9534",
+        "raw_hash": "176d3141727a99edd5059c40939a93fb5cdddf9c74e3fff014d5d82e434b2145",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/constitutional-initiatives-database.html",
-        "checked_at": "2026-11-30T23:23:17.916Z"
+        "checked_at": "2026-12-02T07:58:23.359Z"
       },
       {
         "label": "Florida Association of Counties",
@@ -224,11 +224,11 @@
         "ok": true,
         "content_type": "text/html; charset=UTF-8",
         "hash": "0773ffc92455f4c3055f54e72325e22045ba53083dbb46a989ddce6ed2047808",
-        "raw_hash": "cb1eabe482165984b213b1c4ed1653599fd3c65e2cae681cb4593dc4dad9af9d",
+        "raw_hash": "c4b65d8a0c57cf0afe581e9aabbe7384daf817932048ff1c723ade474ac0bea0",
         "hash_strategy": "normalized_html_text_and_links",
-        "changed_since_last_run": true,
+        "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-association-of-counties.html",
-        "checked_at": "2026-11-30T23:23:18.670Z"
+        "checked_at": "2026-12-02T07:58:23.928Z"
       },
       {
         "label": "Florida League of Cities",
@@ -238,11 +238,11 @@
         "ok": true,
         "content_type": "text/html; charset=UTF-8",
         "hash": "2d9267fd32e3a0eed2a0999dc8a781dc9a2d994fc5c997dcf3a5d9987013d784",
-        "raw_hash": "8725848ff0122d5a064404c6ce980f30c1e115526608cc39491d4374bd77835f",
+        "raw_hash": "13422e5a1cc6f3eaaa0e94a3e31cdabaeee9776cffb490f7fb11045054afe380",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-league-of-cities.html",
-        "checked_at": "2026-11-30T23:23:19.302Z"
+        "checked_at": "2026-12-02T07:58:24.594Z"
       }
     ],
     "changed": [
@@ -253,31 +253,31 @@
         "status": 200,
         "ok": true,
         "content_type": "text/html; charset=utf-8",
-        "hash": "d0f6b871817ba2b9dbe508be9c14c292e89928987fc3dbe626fecfb71601088b",
-        "raw_hash": "195d7535ffaf47f11de2a0601720d207a1c221efe3c91f69ac519e9b9c42e418",
+        "hash": "feddaa8fad9b8436186ae48fc6987d7ab3f8c914001d0de4c3a1d256bb932744",
+        "raw_hash": "10a1611d2c286f065bf7304a7b7da06ce634c1a44696da7bbc4af122a93492c6",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": true,
         "cache_path": "tmp/source-cache/florida-senate-calendars-and-bill-actions.html",
-        "checked_at": "2026-11-30T23:23:11.567Z"
+        "checked_at": "2026-12-02T07:58:17.849Z"
       },
       {
-        "label": "Florida Association of Counties",
-        "url": "https://www.fl-counties.com",
-        "category": "stakeholder",
+        "label": "Florida Office of Economic and Demographic Research",
+        "url": "https://edr.state.fl.us",
+        "category": "official_fiscal",
         "status": 200,
         "ok": true,
-        "content_type": "text/html; charset=UTF-8",
-        "hash": "0773ffc92455f4c3055f54e72325e22045ba53083dbb46a989ddce6ed2047808",
-        "raw_hash": "cb1eabe482165984b213b1c4ed1653599fd3c65e2cae681cb4593dc4dad9af9d",
+        "content_type": "text/html;charset=UTF-8",
+        "hash": "ae5b574c81e54960ed5ebce8597f82f6b02834c3386319dbb85f8d82ecf23703",
+        "raw_hash": "3b4783c588f358b6e7b2b15aa2300605c22214eeff965d9a9c8910a7b9593934",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": true,
-        "cache_path": "tmp/source-cache/florida-association-of-counties.html",
-        "checked_at": "2026-11-30T23:23:18.670Z"
+        "cache_path": "tmp/source-cache/florida-office-of-economic-and-demographic-research.html",
+        "checked_at": "2026-12-02T07:58:21.805Z"
       }
     ]
   },
   "official_pages": {
-    "generated_at": "2026-11-30T23:23:20.440Z",
+    "generated_at": "2026-12-02T07:58:25.813Z",
     "pages": [
       {
         "label": "Florida Senate 2026 Senate bill list",
@@ -345,10 +345,10 @@
       {
         "label": "Florida Senate calendars and bill actions",
         "url": "https://www.flsenate.gov/?Tab=BillActions",
-        "title": "Bill Actions for 11/30/2026 -\n    The Florida Senate",
+        "title": "Bill Actions for 12/2/2026 -\n    The Florida Senate",
         "headings": [
           "The Florida Senate",
-          "Monday, November 30, 2026 Open Calendar",
+          "Wednesday, December 2, 2026 Open Calendar",
           "Bill Actions",
           "Spotlights",
           "2026 Organization Session",
@@ -465,7 +465,7 @@
     ]
   },
   "pdfs": {
-    "generated_at": "2026-11-30T23:23:22.175Z",
+    "generated_at": "2026-12-02T07:58:28.117Z",
     "pdfs": [
       {
         "label": "Florida Senate SJR 2-F pre-meeting analysis",
@@ -522,7 +522,7 @@
     ]
   },
   "claim_updates": {
-    "generated_at": "2026-11-30T23:23:22.500Z",
+    "generated_at": "2026-12-02T07:58:28.435Z",
     "mode": "deterministic-first-pass",
     "claims_added": [],
     "claims_updated": [],
