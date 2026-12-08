@@ -1,6 +1,6 @@
 # Latest Tracker Update
 
-Generated: 2026-12-07T23:49:17.839Z
+Generated: 2026-12-08T21:56:28.323Z
 
 ## Sources Checked
 
@@ -8,7 +8,7 @@ Generated: 2026-12-07T23:49:17.839Z
 
 ## Sources Changed
 
-5
+3
 
 ## Claims
 
