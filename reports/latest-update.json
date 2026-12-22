@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-21T19:48:56.898Z",
+  "generated_at": "2026-12-22T17:32:47.908Z",
   "source_fetch": {
-    "generated_at": "2026-12-21T19:48:52.061Z",
+    "generated_at": "2026-12-22T17:32:43.678Z",
     "sources_checked": 17,
-    "sources_changed": 3,
+    "sources_changed": 2,
     "errors": [],
     "checked": [
       {
@@ -14,11 +14,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "d77b2428699766941c6d5a0c810f766431b16eacde02535a72e716d2cb0fa5c8",
-        "raw_hash": "ff89b96dfd6589420e59593ffe20365cdb35ead099950be75c0fabfd2d8f7b96",
+        "raw_hash": "9f1bd4faffcc67f37733e902556e8a957fe8be23efe08e36f71f5a274350f554",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-2026-senate-bill-list.html",
-        "checked_at": "2026-12-21T19:48:44.979Z"
+        "checked_at": "2026-12-22T17:32:33.787Z"
       },
       {
         "label": "Florida Senate 2026 House bill list",
@@ -28,11 +28,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "a99bcaf5c3de9f5c064de2bab10a18e9592ded737a91260780e5fe5bbf6e13a9",
-        "raw_hash": "a804ad9505857779f1dbe67a4502395690ab057f5e9ab70058fb6606c79bedc4",
+        "raw_hash": "8000e0ffbc077ab4deac6d90382fd0fb937eb731d83a1cdef68183a02c9e1ac1",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-2026-house-bill-list.html",
-        "checked_at": "2026-12-21T19:48:45.280Z"
+        "checked_at": "2026-12-22T17:32:34.175Z"
       },
       {
         "label": "Florida Senate 2026F Senate bill list",
@@ -42,11 +42,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "aef8b9cf322f432f8e8366b91c57dde8e73611a916a7b0db298400f66118c5de",
-        "raw_hash": "a4da85f9736665a6094ea4084bf43b4525e6bb399df02b98db0a68fd1c51e095",
+        "raw_hash": "521ccf65fd26de0b7650605b32676a2eb7b0243982a994dd33f35e606c4a849a",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-2026f-senate-bill-list.html",
-        "checked_at": "2026-12-21T19:48:45.832Z"
+        "checked_at": "2026-12-22T17:32:34.745Z"
       },
       {
         "label": "Florida Senate SJR 2-F bill page",
@@ -56,11 +56,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "3e9f2c6aba5b00b07f9f916aef3346ea6f14bf97cce9200212a0556751a88b6e",
-        "raw_hash": "322b342b184c13849cfe6b979e9707fad638889191bf4a2c2fae5077bee1be5f",
+        "raw_hash": "cf0ffd9df7959b126e65fdd7ee08b145166906b49d991f72467b412e6e479c30",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-sjr-2-f-bill-page.html",
-        "checked_at": "2026-12-21T19:48:46.260Z"
+        "checked_at": "2026-12-22T17:32:35.094Z"
       },
       {
         "label": "Florida Senate SB 4-F bill page",
@@ -70,11 +70,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "4d317707f202d8d67837479b61a8285879118a0b94d78ec5b5974e60f91f4ccd",
-        "raw_hash": "fd14c55dd4b66f5c8c6544693dfe85f04fe512dc4d3263fe374eda0ffa4aa513",
+        "raw_hash": "ff786120423c257a61dc604b4096f5f10fc66009ae4fe9d96309083873b727a1",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-sb-4-f-bill-page.html",
-        "checked_at": "2026-12-21T19:48:46.757Z"
+        "checked_at": "2026-12-22T17:32:35.548Z"
       },
       {
         "label": "Florida Senate SJR 2-F pre-meeting analysis",
@@ -88,7 +88,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-sjr-2-f-pre-meeting-analysis.pdf",
-        "checked_at": "2026-12-21T19:48:47.336Z"
+        "checked_at": "2026-12-22T17:32:36.074Z"
       },
       {
         "label": "Florida Senate SB 4-F pre-meeting analysis",
@@ -102,7 +102,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-sb-4-f-pre-meeting-analysis.pdf",
-        "checked_at": "2026-12-21T19:48:48.068Z"
+        "checked_at": "2026-12-22T17:32:36.920Z"
       },
       {
         "label": "Florida Senate calendars and bill actions",
@@ -111,12 +111,12 @@
         "status": 200,
         "ok": true,
         "content_type": "text/html; charset=utf-8",
-        "hash": "38a37eff7213c4609109e576f3bfba1747a177ab9c1604b9927deff825f33c93",
-        "raw_hash": "f1e1119bdaaeb60455eec0d0eb565cf7b37e654f281d0012dbc8d14beb1ef5b7",
+        "hash": "6980e344172cf96c95e46ba3025a3df877a9509254f9add6b34b1c23c567f8c2",
+        "raw_hash": "473a99312f0b322fc517a5ede38e0d5f309366f8ef9254b34073ee0d7664d112",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": true,
         "cache_path": "tmp/source-cache/florida-senate-calendars-and-bill-actions.html",
-        "checked_at": "2026-12-21T19:48:48.885Z"
+        "checked_at": "2026-12-22T17:32:38.348Z"
       },
       {
         "label": "Florida Senate Special Session D update memo",
@@ -130,7 +130,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-special-session-d-update-memo.pdf",
-        "checked_at": "2026-12-21T19:48:49.800Z"
+        "checked_at": "2026-12-22T17:32:39.048Z"
       },
       {
         "label": "Florida Senate Special Session D memo and information",
@@ -144,7 +144,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-senate-special-session-d-memo-and-information.pdf",
-        "checked_at": "2026-12-21T19:48:49.995Z"
+        "checked_at": "2026-12-22T17:32:39.352Z"
       },
       {
         "label": "Governor Special Session F proclamation",
@@ -158,7 +158,7 @@
         "hash_strategy": "raw_bytes",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/governor-special-session-f-proclamation.pdf",
-        "checked_at": "2026-12-21T19:48:50.374Z"
+        "checked_at": "2026-12-22T17:32:40.047Z"
       },
       {
         "label": "Governor press release on property tax special session",
@@ -167,12 +167,12 @@
         "status": 200,
         "ok": true,
         "content_type": "text/html; charset=utf-8",
-        "hash": "c19a192dff1f2561798a1b02a03e787d3cea382f0730e35cc94c2fb388bcd8cb",
-        "raw_hash": "cfcd6b5f1e084ac8de70d3c4fa2498bf9ef31f964907faa106a129496b5cb5bf",
+        "hash": "6953960c76105750ce46c6af6e26816574a943f5138300be096a374cb945e629",
+        "raw_hash": "a3e9ed23cce41fbf10cd7cd234b569b6e289b11832ecfb5b26878d3e3ad761ec",
         "hash_strategy": "normalized_html_text_and_links",
-        "changed_since_last_run": false,
+        "changed_since_last_run": true,
         "cache_path": "tmp/source-cache/governor-press-release-on-property-tax-special-session.html",
-        "checked_at": "2026-12-21T19:48:50.890Z"
+        "checked_at": "2026-12-22T17:32:41.060Z"
       },
       {
         "label": "Florida Office of Economic and Demographic Research",
@@ -182,11 +182,11 @@
         "ok": true,
         "content_type": "text/html;charset=UTF-8",
         "hash": "c8a4395742bdb02105b075a7d133b3b3dab83325c8c52b6fda001b7c67b4be1f",
-        "raw_hash": "629f1e1bea9ba5b22d164a99a9a2a0d606025d39e0d7411b6a2e4e8c4b798ce0",
+        "raw_hash": "671ef54e0e4bb0f63db20313c9f3d76c9e3fbe55cfd2646d084c5065fc77b8b6",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-office-of-economic-and-demographic-research.html",
-        "checked_at": "2026-12-21T19:48:51.075Z"
+        "checked_at": "2026-12-22T17:32:41.422Z"
       },
       {
         "label": "Florida Department of State constitutional amendments",
@@ -196,11 +196,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "068976958978e24e72287b1d3a6fad359ba829893fd78177b17e78ceac44fcdd",
-        "raw_hash": "09c25bf5cf936c521bcda143cbd12c494fb450be1031842256321987b4132ae7",
+        "raw_hash": "49b9a87d4645b4564ca6c7fb1bfdc34aef06c382f1d6d847efa0445a022f4c31",
         "hash_strategy": "normalized_html_text_and_links",
-        "changed_since_last_run": true,
+        "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-department-of-state-constitutional-amendments.html",
-        "checked_at": "2026-12-21T19:48:51.459Z"
+        "checked_at": "2026-12-22T17:32:42.370Z"
       },
       {
         "label": "Constitutional initiatives database",
@@ -210,11 +210,11 @@
         "ok": true,
         "content_type": "text/html; charset=utf-8",
         "hash": "9da0938f12201bfa1a79927cd7dc02977c4471e67656d3ad3fee63fa3d106963",
-        "raw_hash": "2338fbaf4311249771ccd29b74402fcd1a46959822c37d471b0dfdfbb081a55e",
+        "raw_hash": "96578642fbc715f89c4a7f6a24df982e8073379eaf9b4fb51062ed19784e0f9c",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/constitutional-initiatives-database.html",
-        "checked_at": "2026-12-21T19:48:51.549Z"
+        "checked_at": "2026-12-22T17:32:42.526Z"
       },
       {
         "label": "Florida Association of Counties",
@@ -228,7 +228,7 @@
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-association-of-counties.html",
-        "checked_at": "2026-12-21T19:48:51.747Z"
+        "checked_at": "2026-12-22T17:32:42.991Z"
       },
       {
         "label": "Florida League of Cities",
@@ -238,11 +238,11 @@
         "ok": true,
         "content_type": "text/html; charset=UTF-8",
         "hash": "3ed8d314541a34b7c66cfcbf8fedd2d850dd886776ace8d123e62c25c6aa7afb",
-        "raw_hash": "baf6c1bd66da330059c7c2d3683dd81cc923813869587000cf679e16317809fb",
+        "raw_hash": "8f458cd8a83b5a6dafd35f1c134a65d3aa222aeacb78a7dd869c6192cf0bdae1",
         "hash_strategy": "normalized_html_text_and_links",
-        "changed_since_last_run": true,
+        "changed_since_last_run": false,
         "cache_path": "tmp/source-cache/florida-league-of-cities.html",
-        "checked_at": "2026-12-21T19:48:51.881Z"
+        "checked_at": "2026-12-22T17:32:43.468Z"
       }
     ],
     "changed": [
@@ -253,45 +253,31 @@
         "status": 200,
         "ok": true,
         "content_type": "text/html; charset=utf-8",
-        "hash": "38a37eff7213c4609109e576f3bfba1747a177ab9c1604b9927deff825f33c93",
-        "raw_hash": "f1e1119bdaaeb60455eec0d0eb565cf7b37e654f281d0012dbc8d14beb1ef5b7",
+        "hash": "6980e344172cf96c95e46ba3025a3df877a9509254f9add6b34b1c23c567f8c2",
+        "raw_hash": "473a99312f0b322fc517a5ede38e0d5f309366f8ef9254b34073ee0d7664d112",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": true,
         "cache_path": "tmp/source-cache/florida-senate-calendars-and-bill-actions.html",
-        "checked_at": "2026-12-21T19:48:48.885Z"
+        "checked_at": "2026-12-22T17:32:38.348Z"
       },
       {
-        "label": "Florida Department of State constitutional amendments",
-        "url": "https://dos.fl.gov/elections/laws-rules/constitutional-amendmentsinitiatives",
-        "category": "official_election",
+        "label": "Governor press release on property tax special session",
+        "url": "https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-announces-special-session-property-tax-relief-unveils-save",
+        "category": "official_executive",
         "status": 200,
         "ok": true,
         "content_type": "text/html; charset=utf-8",
-        "hash": "068976958978e24e72287b1d3a6fad359ba829893fd78177b17e78ceac44fcdd",
-        "raw_hash": "09c25bf5cf936c521bcda143cbd12c494fb450be1031842256321987b4132ae7",
+        "hash": "6953960c76105750ce46c6af6e26816574a943f5138300be096a374cb945e629",
+        "raw_hash": "a3e9ed23cce41fbf10cd7cd234b569b6e289b11832ecfb5b26878d3e3ad761ec",
         "hash_strategy": "normalized_html_text_and_links",
         "changed_since_last_run": true,
-        "cache_path": "tmp/source-cache/florida-department-of-state-constitutional-amendments.html",
-        "checked_at": "2026-12-21T19:48:51.459Z"
-      },
-      {
-        "label": "Florida League of Cities",
-        "url": "https://www.flcities.com",
-        "category": "stakeholder",
-        "status": 200,
-        "ok": true,
-        "content_type": "text/html; charset=UTF-8",
-        "hash": "3ed8d314541a34b7c66cfcbf8fedd2d850dd886776ace8d123e62c25c6aa7afb",
-        "raw_hash": "baf6c1bd66da330059c7c2d3683dd81cc923813869587000cf679e16317809fb",
-        "hash_strategy": "normalized_html_text_and_links",
-        "changed_since_last_run": true,
-        "cache_path": "tmp/source-cache/florida-league-of-cities.html",
-        "checked_at": "2026-12-21T19:48:51.881Z"
+        "cache_path": "tmp/source-cache/governor-press-release-on-property-tax-special-session.html",
+        "checked_at": "2026-12-22T17:32:41.060Z"
       }
     ]
   },
   "official_pages": {
-    "generated_at": "2026-12-21T19:48:52.655Z",
+    "generated_at": "2026-12-22T17:32:44.542Z",
     "pages": [
       {
         "label": "Florida Senate 2026 Senate bill list",
@@ -359,10 +345,10 @@
       {
         "label": "Florida Senate calendars and bill actions",
         "url": "https://www.flsenate.gov/?Tab=BillActions",
-        "title": "Bill Actions for 12/21/2026 -\n    The Florida Senate",
+        "title": "Bill Actions for 12/22/2026 -\n    The Florida Senate",
         "headings": [
           "The Florida Senate",
-          "Monday, December 21, 2026 Open Calendar",
+          "Tuesday, December 22, 2026 Open Calendar",
           "Bill Actions",
           "Spotlights",
           "Happy Holidays",
@@ -381,11 +367,15 @@
       {
         "label": "Governor press release on property tax special session",
         "url": "https://www.flgov.com/eog/news/press/2026/governor-ron-desantis-announces-special-session-property-tax-relief-unveils-save",
-        "title": "One moment, please...Loader",
-        "headings": [],
-        "mentions_property_tax": false,
-        "mentions_special_session": false,
-        "text_sample": "Loader Please wait while your request is being verified... (function(z,F){var a0V={z:0x96,F:0x9d,X:0x9c,O:0x84,U:0x72,d:0x8a,P:0x9f},k=a0O,X=z();while(!![]){try{var O=parseInt(k(0x8e))/0x1+-parseInt(k(0x7b))/0x2*(-parseInt(k(0x6d))/0x3)+parseInt(k(a0V.z))/0x4*(parseInt(k(a0V.F))/0x5)+parseInt(k(0x8d))/0x6*(-parseInt(k(0x69))/0x7)+parseInt(k(a0V.X))/0x8*(-parseInt(k(a0V.O))/0x9)+parseInt(k(a0V.U))/0xa+parseInt(k(a0V.d))/0xb*(parseInt(k(a0V.P))/0xc);if(O===F)break;else X['push'](X['shift']());}catch(U){X['push'](X['shift']());}}}(a0X,0x4d611));function a0X(){var M=['mimeTypes','action','value','Loaded','4QgMNaz','ById','append','appendChil','appVersion','techange','48YssnbU','326925flSmxx','entries','12AHYRii','input','search','d49030b349','942669VMjWow','languages','submit','form','589263lkwote','userAgent','7fa3b767c4','toString','GET','1020480fwyAxT','test','addEventLi','0950635027','length','open','webdriver','a6105c0a61','attachEven','4XVZZns','cttl','(((.+)+)+)','__proto__','plugins','hidden','60b54a2be4','style','stener','494847mByuXm','prototype','name','constructo','type','createElem','665731KLVZnb','1b41b08f12','document','18sUkHvf','430048gnukqT','method','ent','map'];a0X="
+        "title": "Governor Ron DeSantis Announces Special Session on Property Tax Relief & Unveils “Save Our Homes” Property Tax Elimination Proposal | Executive Office of the Governor",
+        "headings": [
+          "Main",
+          "Governor Ron DeSantis Announces Special Session on Property Tax Relief & Unveils “Save Our Homes” Property Tax Elimination Proposal",
+          "News Menu"
+        ],
+        "mentions_property_tax": true,
+        "mentions_special_session": true,
+        "text_sample": "Skip to main content Executive Office of the Governor Ron DeSantis 46ᵀᴴ Governor of Florida Flag Status: Full Staff Main Governor First Lady Lieutenant Governor Leadership Newsroom Info Center Search Newsroom Home Newsroom Press Releases 2026 Governor Ron DeSantis Announces Speci... Governor Ron DeSantis Announces Special Session on Property Tax Relief & Unveils “Save Our Homes” Property Tax Elimination Proposal May 27 2026 TAMPA, Fla.— Today, Governor Ron DeSantis announced he is calling for a special session of the Florida Legislature during the week of June 1 to consider a constitutional amendment aimed at delivering broad property tax relief for Florida homeowners. The proposal, titled “Save Our Homes from Excessive Property Taxes,” provides for the immediate increase in the homestead exemption and calls for a schedule for full elimination through general law.“Today in Tampa, I outlined the Save Our Homes from Excessive Property Taxes plan that will eliminate taxes on homesteads,” said Governor Ron DeSantis. “Property tax revenue collected by local governments has nearly doubled in the past seven years and is expected to reach an astounding $83 billion by 2032. Florida homeowne"
       },
       {
         "label": "Florida Office of Economic and Demographic Research",
@@ -477,7 +467,7 @@
     ]
   },
   "pdfs": {
-    "generated_at": "2026-12-21T19:48:55.785Z",
+    "generated_at": "2026-12-22T17:32:46.323Z",
     "pdfs": [
       {
         "label": "Florida Senate SJR 2-F pre-meeting analysis",
@@ -534,7 +524,7 @@
     ]
   },
   "claim_updates": {
-    "generated_at": "2026-12-21T19:48:56.027Z",
+    "generated_at": "2026-12-22T17:32:46.680Z",
     "mode": "deterministic-first-pass",
     "claims_added": [],
     "claims_updated": [],
